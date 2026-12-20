@@ -88,7 +88,7 @@ $replacements = [ordered]@{
 }
 
 $allowExt      = @(".md", ".json", ".lua", ".h", ".hpp", ".cpp", ".yml", ".yaml")
-$ignoreTopDirs = @(".git", ".xmake", ".cache", ".vscode", "build", "bin")
+$ignoreTopDirs = @(".git", ".xmake", ".cache", ".vscode", ".agents", ".github", "build", "bin")
 
 $files = Get-ChildItem -Path $rootDir -Recurse -File | Where-Object {
     $ext = $_.Extension.ToLowerInvariant()

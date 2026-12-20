@@ -56,6 +56,10 @@ jobs:
       - run: |
           xmake f -a x64 -m release -p windows --toolchain=clang-cl --target_type=${{ matrix.target_type }} -y
 
+      - name: Check Tooth LeviLamina version
+        shell: pwsh
+        run: .\scripts\check-tooth-version.ps1 -TargetType ${{ matrix.target_type }}
+
       - run: |
           xmake -w -y
 

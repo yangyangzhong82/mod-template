@@ -11,6 +11,8 @@
     "config.regenerate_hint": "您也可以删除 config.jsonc，在下次启动时重新生成配置文件。",
     "config.updated_missing_keys": "已自动补齐 {} 个缺失配置项，并保留原有注释与已有项顺序。",
     "config.update_missing_keys_failed": "自动补齐缺失配置项失败，请手动检查 config.jsonc。",
+    "config.unknown_keys": "配置文件包含未知配置项，这些配置项将被忽略：",
+    "config.unknown_key_item": "- {}",
     "config.save_error": "保存配置文件失败: {}",
     "i18n.loaded": "已加载语言: {}",
     "i18n.load_error": "加载语言文件失败 {}: {}",
